@@ -1,0 +1,20 @@
+{
+  "name": "programadores-lab",
+  "version": "1.0.0",
+  "description": "Simulação de sincronização: 5 programadores, compilador e banco de dados",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && node dist/laboratorio.js",
+    "dev": "npm run build && node dist/laboratorio.js"
+  },
+  "dependencies": {
+    "log-update": "^6.1.0",
+    "picocolors": "^1.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.5.0"
+  }
+}
